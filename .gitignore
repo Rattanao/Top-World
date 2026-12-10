@@ -1,0 +1,7 @@
+_test/
+_samples/
+input/
+output/
+*.xls
+*.xlsx
+*.pdf
